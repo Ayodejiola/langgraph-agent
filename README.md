@@ -10,8 +10,6 @@ The animated diagram illustrates the complete path from startup and graph setup 
 
 ![Animated LangGraph agent flow](linkedin-agent-flow.gif)
 
-For a social post, download and upload the [animated GIF](linkedin-agent-flow.gif) or the [static PNG](linkedin-agent-diagram.png). The [SVG source](langgraph-agent-flow.svg) is also available.
-
 For the in-depth explanation, see the [complete agent guide](LANGGRAPH_AGENT_GUIDE.md).
 
 ## What it demonstrates
