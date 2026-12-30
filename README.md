@@ -10,6 +10,8 @@ The animated diagram illustrates the complete path from startup and graph setup 
 
 [![Detailed animated LangGraph agent flow](langgraph-agent-flow.svg)](langgraph-agent-flow.svg)
 
+For a social post, download and upload the [static PNG diagram](linkedin-agent-diagram.png). The SVG above remains the animated version.
+
 For the in-depth explanation, see the [complete agent guide](LANGGRAPH_AGENT_GUIDE.md).
 
 ## What it demonstrates
@@ -28,6 +30,7 @@ For the in-depth explanation, see the [complete agent guide](LANGGRAPH_AGENT_GUI
 ├── langgraph_tool_agent.py       # Agent, graph, model client, and tool dispatcher
 ├── infrastructure_tools.py       # Deterministic simulated AKS data
 ├── langgraph-agent-flow.svg      # Detailed animated runtime diagram
+├── linkedin-agent-diagram.png    # Static diagram export for social sharing
 ├── LANGGRAPH_AGENT_GUIDE.md      # Full architecture and code walkthrough
 ├── requirements.txt              # Python dependencies
 └── .gitignore
