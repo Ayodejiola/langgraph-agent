@@ -8,9 +8,9 @@ A small, local-first example of an LLM agent built with LangGraph, LM Studio, an
 
 The animated diagram illustrates the complete path from startup and graph setup through model requests, validation, tool execution, the result loop, and termination. The animation shows possible flow; it is not live runtime telemetry.
 
-[![Detailed animated LangGraph agent flow](langgraph-agent-flow.svg)](langgraph-agent-flow.svg)
+![Animated LangGraph agent flow](linkedin-agent-flow.gif)
 
-For a social post, download and upload the [static PNG diagram](linkedin-agent-diagram.png). The SVG above remains the animated version.
+For a social post, download and upload the [animated GIF](linkedin-agent-flow.gif) or the [static PNG](linkedin-agent-diagram.png). The [SVG source](langgraph-agent-flow.svg) is also available.
 
 For the in-depth explanation, see the [complete agent guide](LANGGRAPH_AGENT_GUIDE.md).
 
@@ -30,6 +30,7 @@ For the in-depth explanation, see the [complete agent guide](LANGGRAPH_AGENT_GUI
 ├── langgraph_tool_agent.py       # Agent, graph, model client, and tool dispatcher
 ├── infrastructure_tools.py       # Deterministic simulated AKS data
 ├── langgraph-agent-flow.svg      # Detailed animated runtime diagram
+├── linkedin-agent-flow.gif       # Full-canvas animated export for sharing
 ├── linkedin-agent-diagram.png    # Static diagram export for social sharing
 ├── LANGGRAPH_AGENT_GUIDE.md      # Full architecture and code walkthrough
 ├── requirements.txt              # Python dependencies
